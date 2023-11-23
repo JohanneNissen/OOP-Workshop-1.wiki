@@ -6,4 +6,5 @@ Verb/Noun analysis of Program specification :D
 
 
 Klasse Diagram
+
 <img width="398" alt="Skærmbillede 2023-11-23 kl  09 15 12" src="https://github.com/JohanneNissen/OOP-Workshop-1/assets/144238489/6a6e167b-c7d1-4031-ac3d-98b66a47a4f1">
