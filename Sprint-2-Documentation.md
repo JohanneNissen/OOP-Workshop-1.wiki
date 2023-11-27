@@ -11,4 +11,4 @@ Klasse Diagram
 
 Klasse Diagram 2.0
 
-<img width="335" alt="Skærmbillede 2023-11-27 kl  10 37 17" src="https://github.com/JohanneNissen/OOP-Workshop-1/assets/144238489/cc5b52a8-e51d-463a-95d4-25c415aa37ca">
+<img width="323" alt="Skærmbillede 2023-11-27 kl  11 03 53" src="https://github.com/JohanneNissen/OOP-Workshop-1/assets/144238489/a6c81f4f-6a7f-42d5-af28-d45b3be7af57">
